@@ -2,6 +2,10 @@
 
 Compare median filling with iterative imputation for missing numeric customer income.
 
+## Live Streamlit app
+
+[Open Income Recovery Lab](https://income-recovery-lab-pvunuhdrcuqryfv2djrebz.streamlit.app/)
+
 ## Overview
 
 Iterative imputation estimates a missing value from the other selected numeric predictors. The comparison makes the difference from a simple median baseline visible.
@@ -16,6 +20,30 @@ Iterative imputation estimates a missing value from the other selected numeric p
 ## Method
 
 Median imputation and scikit-learn IterativeImputer (MICE-style chained estimates).
+
+## Flow diagram
+
+```mermaid
+flowchart TD
+  A[Upload CSV or use sample] --> B[Choose income target and predictors]
+  B --> C[Calculate median and iterative estimates]
+  C --> D[Compare values for missing rows]
+  D --> E[Review or download report]
+```
+
+**In simple English:** Follow the arrows from the CSV input through the analysis to the report or visualization.
+
+## Concepts and tools in simple English
+
+- **Imputation:** filling an empty value using information from the dataset.
+- **Median:** the middle value; a simple baseline for filling missing numbers.
+- **Iterative imputation:** estimate a missing column from the other selected columns, then repeat the estimates.
+
+- **Python:** the programming language used for the app and analysis.
+- **Streamlit:** turns Python code into an interactive web page.
+- **Pandas:** reads CSV files and works with rows and columns.
+- **NumPy:** supports numeric calculations.
+- **Matplotlib and Seaborn:** create charts where the project needs them.
 
 ## Dataset and input requirements
 
